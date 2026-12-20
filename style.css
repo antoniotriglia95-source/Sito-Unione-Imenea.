@@ -55,7 +55,6 @@ body  { background: var(--bg-cream); overflow-x: hidden; -webkit-font-smoothing:
     display: none; margin-top: 12px; font-family: 'Josefin Sans', sans-serif;
     font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; color: #8b2a2a;
 }
-#site { display: none; }
 
 /* ════════════════════════════════════════
    NAVBAR
